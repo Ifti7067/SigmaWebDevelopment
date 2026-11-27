@@ -1,0 +1,48 @@
+
+/* Styling with ID */
+#firstdiv {
+    padding: 20px;
+    margin: 10px;
+}
+
+#seconddiv {
+    padding: 20px;
+    margin: 10px;
+    background-color: lightgray;
+}
+
+/* Styling with Classes */
+.box {
+    padding: 20px;
+    margin: 10px;
+    border: 2px solid black;
+}
+
+.red {
+    background-color: red;
+    color: white;
+}
+
+.blue {
+    background-color: blue;
+    color: white;
+}
+
+.green {
+    background-color: green;
+    color: white;
+}
+
+.bg-yellow {
+    background-color: yellow;
+    color: black;
+}
+
+.text-large {
+    font-size: 25px;
+    margin: 15px;
+}
+
+#unique-box {
+    border: 4px dashed purple;
+}
