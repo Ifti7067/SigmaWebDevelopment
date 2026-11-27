@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+img {
+    border-radius: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin-top: 15px;
+    background-color: white;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: lightblue;
+}
+
+ul, ol {
+    background-color: white;
+    width: 200px;
+    padding: 20px 40px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+li {
+    margin: 8px;
+}
