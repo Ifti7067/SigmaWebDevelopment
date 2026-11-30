@@ -1,0 +1,42 @@
+
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+/* Heading */
+h1 {
+    color: darkblue;
+    background-color: lightblue;
+    padding: 15px;
+}
+
+/* Section headings */
+h2 {
+    color: darkgreen;
+}
+
+/* Paragraphs */
+p {
+    font-size: 18px;
+}
+
+/* Class selector */
+.special {
+    color: purple;
+    font-weight: bold;
+}
+
+/* ID selector */
+#unique {
+    color: darkred;
+    background-color: lightpink;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+}
