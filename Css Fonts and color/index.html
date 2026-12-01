@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Fonts and Color</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Heading 1 */
+        h1 {
+            font-family: 'Helvetica Neue', sans-serif;
+            color: #007BFF;
+            font-size: 40px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        /* Heading 2 */
+        h2 {
+            text-transform: capitalize;
+            color: darkgreen;
+            font-family: Roboto, sans-serif;
+            font-size: 30px;
+        }
+
+        /* Heading 3 */
+        h3 {
+            text-transform: uppercase;
+            color: crimson;
+            text-decoration-line: underline;
+            text-decoration-color: #007BFF;
+            text-decoration-style: dotted;
+            text-decoration-thickness: 3px;
+            font-size: 25px;
+        }
+
+        /* Paragraph */
+        p {
+            font-family: Arial, sans-serif;
+            color: #333;
+            font-size: 20px;
+            line-height: 1.6;
+            font-style: italic;
+            font-weight: 500;
+            text-decoration: underline;
+        }
+
+        /* First paragraph */
+        .para1 {
+            color: rgb(0, 128, 128);
+            text-align: center;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        /* Second paragraph */
+        .para2 {
+            color: rgba(255, 0, 0, 0.8);
+            text-align: justify;
+            text-decoration: none;
+            word-spacing: 5px;
+        }
+
+        /* Text shadow */
+        .shadow {
+            text-shadow: 2px 2px 5px gray;
+        }
+
+        /* Background and color */
+        .container {
+            background-color: #f0f0f0;
+        }
+
+        /* Highlight text */
+        .highlight {
+            color: white;
+            background-color: orange;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="shadow">Fonts</h1>
+
+        <h2>about Fonts</h2>
+
+        <h3>Another font</h3>
+
+        <p class="para1">
+            This is a paragraph with a custom font.
+        </p>
+
+        <p class="para2">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Voluptate molestiae recusandae nihil? Laborum perspiciatis
+            porro explicabo dicta ducimus dolorem veniam, veritatis
+            adipisci doloremque eaque officia illo quo itaque ex?
+            Repellendus, in consequuntur temporibus ad sint quae repellat
+            mollitia. Excepturi amet maxime necessitatibus suscipit eaque magnam?
+        </p>
+
+        <p class="highlight">
+            This is highlighted text.
+        </p>
+    </div>
+
+</body>
+</html>
