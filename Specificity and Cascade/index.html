@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specificity</title>
+
+    <style>
+
+        /* 0 - Universal Selector */
+        * {
+            color: black;
+        }
+
+        /* 1 - Element Selector */
+        h1 {
+            color: aqua;
+        }
+
+        /* 10 - Class Selector */
+        .yellow {
+            color: yellow;
+        }
+
+        .cred {
+            color: red;
+        }
+
+        .cpurple {
+            color: purple;
+        }
+
+        /* 11 - Element + Class */
+        h1.yellow {
+            color: orange;
+        }
+
+        /* 100 - ID Selector */
+        #heading {
+            color: blue;
+        }
+
+        /* 111 - ID + Class + Element */
+        h1#heading.yellow {
+            color: brown;
+        }
+
+        /* 120 - ID + Two Classes */
+        #heading.yellow.cred {
+            color: pink;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <!-- 1000 - Inline CSS -->
+        <h1 id="heading"
+            class="yellow cred cpurple"
+            style="color: green;">
+
+            CSS Specificity
+
+        </h1>
+    </div>
+
+</body>
+</html>
