@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Units</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PX - Fixed Unit */
+        .px {
+            width: 300px;
+            height: 100px;
+            background-color: lightcoral;
+            margin: 10px;
+        }
+
+        /* VW - Viewport Width */
+        .vw {
+            width: 50vw;
+            height: 100px;
+            background-color: lightblue;
+            margin: 10px;
+        }
+
+        /* VH - Viewport Height */
+        .vh {
+            width: 300px;
+            height: 20vh;
+            background-color: lightgreen;
+            margin: 10px;
+        }
+
+        /* REM - Root Font Size */
+        html {
+            font-size: 16px;
+        }
+
+        .rem {
+            width: 20rem;
+            height: 6rem;
+            background-color: lightyellow;
+            margin: 10px;
+            font-size: 1.5rem;
+        }
+
+        /* EM - Parent Font Size */
+        .parent {
+            font-size: 20px;
+            margin: 10px;
+        }
+
+        .em {
+            width: 15em;
+            height: 5em;
+            background-color: lightpink;
+            font-size: 1em;
+        }
+
+        /* % - Percentage of Parent */
+        .parent-percent {
+            width: 500px;
+            height: 150px;
+            background-color: lightgray;
+            margin: 10px;
+        }
+
+        .percent {
+            width: 50%;
+            height: 50%;
+            background-color: orange;
+        }
+
+        /* VMIN - Smaller Viewport Dimension */
+        .vmin {
+            width: 20vmin;
+            height: 20vmin;
+            background-color: violet;
+            margin: 10px;
+        }
+
+        /* VMAX - Larger Viewport Dimension */
+        .vmax {
+            width: 20vmax;
+            height: 10vmax;
+            background-color: skyblue;
+            margin: 10px;
+        }
+
+        /* CH - Character Width */
+        .ch {
+            width: 30ch;
+            background-color: lightseagreen;
+            margin: 10px;
+        }
+
+        /* EX - x-height of Font */
+        .ex {
+            width: 20ex;
+            background-color: wheat;
+            margin: 10px;
+        }
+
+        /* MM, CM, IN, PT, PC - Physical Units */
+        .physical {
+            width: 5cm;
+            height: 2cm;
+            background-color: thistle;
+            margin: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Units Demonstration</h2>
+
+    <div class="px">PX - 300px</div>
+
+    <div class="vw">VW - 50vw</div>
+
+    <div class="vh">VH - 20vh</div>
+
+    <div class="rem">REM - 20rem</div>
+
+    <div class="parent">
+        Parent: 20px
+        <div class="em">EM - 15em</div>
+    </div>
+
+    <div class="parent-percent">
+        Parent: 500px
+        <div class="percent">50%</div>
+    </div>
+
+    <div class="vmin">VMIN</div>
+
+    <div class="vmax">VMAX</div>
+
+    <div class="ch">CH - 30ch</div>
+
+    <div class="ex">EX - 20ex</div>
+
+    <div class="physical">CM - 5cm</div>
+
+</body>
+</html>
